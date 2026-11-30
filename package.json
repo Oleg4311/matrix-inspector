@@ -1,5 +1,11 @@
 {
+  "name": "matrix-inspector",
+  "private": true,
+  "engines": {
+    "node": ">=12"
+  },
   "scripts": {
-    "start": "node src/index.js"
+    "start": "node src/index.js",
+    "test": "node --test"
   }
 }
