@@ -37,8 +37,8 @@ npm test
 
 ## Что добавлено позже
 
-В 2026 году с помощью Claude Code: тесты, CI, экспорт функций для тестов, это описание. Алгоритм и вывод не менялись. Исходное состояние отмечено тегом `original`.
+В 2026 году: тесты, CI, экспорт функций для тестов, это описание. Алгоритм и вывод не менялись. Исходное состояние отмечено тегом `original`.
 
 ## English
 
-A small dependency-free Node.js CLI (May 2025) that generates a random 10×10 matrix, marks the row with the global minimum, prints the smallest positive value per row and the minimum number of replacements needed to avoid three consecutive values of the same sign. Run with `npm start`, test with `npm test`. Tests, CI and this README were added in 2026 with Claude Code; the original state is tagged `original`.
+A small dependency-free Node.js CLI (May 2025) that generates a random 10×10 matrix, marks the row with the global minimum, prints the smallest positive value per row and the minimum number of replacements needed to avoid three consecutive values of the same sign. Run with `npm start`, test with `npm test`. Tests, CI and this README were added in 2026; the original state is tagged `original`.
