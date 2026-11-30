@@ -99,4 +99,8 @@ function printTable(mat) {
   console.log(sep);
 }
 
-printTable(generateMatrix(ROWS, COLS, MIN, MAX));
+if (require.main === module) {
+  printTable(generateMatrix(ROWS, COLS, MIN, MAX));
+}
+
+module.exports = { generateMatrix, findMinRow, analyze, printTable };
